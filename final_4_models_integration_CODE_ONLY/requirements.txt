@@ -1,0 +1,25 @@
+# Backend / frontend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# Core ML
+numpy
+scipy
+torch
+torchvision
+opencv-python
+pillow
+
+# Sign Language -> Text
+mediapipe
+
+# Age/Gender
+ultralytics
+timm
+
+# Text to Speech + Speech to Text
+librosa
+soundfile
+unidecode
